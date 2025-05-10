@@ -27,7 +27,7 @@ library_name: diffusers
 
 # ACE-Step: A Step Towards Music Generation Foundation Model
 
-![ACE-Step Framework](https://github.com/ACE-Step/ACE-Step/raw/main/fig/ACE-Step_framework.png)
+![ACE-Step Framework](https://github.com/ACE-Step/ACE-Step/raw/main/assets/ACE-Step_framework.png)
 
 ## Model Description
 
