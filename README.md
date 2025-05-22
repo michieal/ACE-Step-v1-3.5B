@@ -3,6 +3,7 @@ license: apache-2.0
 tags:
 - music
 - text2music
+- acestep
 pipeline_tag: text-to-audio
 language:
 - en
@@ -22,7 +23,6 @@ language:
 - hu
 - ko
 - hi
-library_name: diffusers
 ---
 
 # ACE-Step: A Step Towards Music Generation Foundation Model
